@@ -1,3 +1,5 @@
+男子学生寮に棲む幽霊去除馬賽克補丁
+
 需一併安裝的檔案：
 - GhostHboys-PixelateDisabled-Test.pak
 - GhostHboys-PixelateDisabled-Test.ucas
