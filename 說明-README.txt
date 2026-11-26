@@ -1,9 +1,9 @@
 男子学生寮に棲む幽霊去除馬賽克補丁(GhostHboys-PixelateDisabled)
 
 需一併安裝的檔案：
-- GhostHboys-PixelateDisabled-Test.pak
-- GhostHboys-PixelateDisabled-Test.ucas
-- GhostHboys-PixelateDisabled-Test.utoc
+- `GhostHboys-PixelateDisabled-Test.pak`
+- `GhostHboys-PixelateDisabled-Test.ucas`
+- `GhostHboys-PixelateDisabled-Test.utoc`
 
 安裝方法：
 1. 關閉遊戲。
@@ -21,13 +21,13 @@
 1. 關閉遊戲。
 2. 從 `Paks` 目錄中刪除那三個 `GhostHboys-PixelateDisabled-Test` 檔案。
 
-該資源包已通過 `retoc verify` 驗證。在維護者的遊戲環境中測試通過；若使用其他遊戲版本或配置，實際效果可能有所不同。
+該資源包已通過 retoc verify 驗證。在維護者的遊戲環境中測試通過；若使用其他遊戲版本或配置，實際效果可能有所不同。
 
 
 Files to share and install together:
-- GhostHboys-PixelateDisabled-Test.pak
-- GhostHboys-PixelateDisabled-Test.ucas
-- GhostHboys-PixelateDisabled-Test.utoc
+- `GhostHboys-PixelateDisabled-Test.pak`
+- `GhostHboys-PixelateDisabled-Test.ucas`
+- `GhostHboys-PixelateDisabled-Test.utoc`
 
 Install:
 1. Close the game.
@@ -35,8 +35,8 @@ Install:
 3. Start the game and check the scene that uses the pixelation effect.
 
 What this changes:
-- Overrides /Game/ChromaShaders/Materials/MI_Pixelate_Selected only.
-- Keeps the original parent material M_Pixelate_Selected.
+- Overrides `/Game/ChromaShaders/Materials/MI_Pixelate_Selected` only.
+- Keeps the original parent material `M_Pixelate_Selected`.
 - Changes the Pixelation Scale scalar from about 14.55725 to 1.0.
 - Keeps Effect Distance unchanged at about 3091.6355.
 - Does not modify the original game containers, saves, or language patch.
@@ -44,7 +44,7 @@ What this changes:
 
 Uninstall:
 1. Close the game.
-2. Delete the three GhostHboys-PixelateDisabled-Test files from Paks.
+2. Delete the three `GhostHboys-PixelateDisabled-Test` files from `Paks`.
 
 The container was verified with retoc verify. Tested successfully in the
 maintainer's game setup; other game versions or configurations may differ.
